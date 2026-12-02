@@ -38,8 +38,7 @@ Interested in applying data-driven methods, predictive modeling, and machine lea
 
 ### 📂 Featured Projects
 
-*Credit-card-fraud-detection
-*
+*Credit-card-fraud-detection*
 
 ### 📫 Connect with Me
 
