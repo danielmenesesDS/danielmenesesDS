@@ -2,7 +2,7 @@
 <h1 align="center">Hi, I'm Daniel Meneses 👋</h1>
 
 <h3 align="center">
-Physics Engineering Student | Data Science | Business intelligence
+Physics Engineering Student | Data Science | Financial Analytics
 </h3>
 
 <p align="center">
